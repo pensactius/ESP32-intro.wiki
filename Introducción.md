@@ -72,3 +72,12 @@ Para instalar las placas ESP32 sigue estos pasos:
 
 Debería quedar algo así:
 ![](https://github.com/pensactius/ESP32-intro/blob/main/wiki/arduino-preferencias.PNG)
+
+A continuación deberás usar esta nueva entrada para descargar las placas ESP32 al IDE de Arduino:
+* En el IDE de Arduino haz clic en el menú Herramientas.
+* Busca el apartado de Placa: (i.e. Placa: Arduino/Genuino Uno).
+* Se abrirá un submenú cuando selecciones la entrada Placa:.
+* En la parte superior del submenu aparece Gestor de Tarjetas... Haz clic en éste para abrir el cuadro de diálogo Gestor de Tarjetas.
+* En el filtro de búsqueda teclea “esp32”.
+* Deberías encontrar “esp32 by Espressif Systems”. Selecciona esta entrada y haz clic en el botón Instalar.
+* Esto instalará las placas ESP32 en el IDE de Arduino.
