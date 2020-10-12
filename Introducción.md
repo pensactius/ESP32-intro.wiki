@@ -15,7 +15,7 @@ La gama [ESP32](https://www.espressif.com/en/products/hardware/esp32/overview) e
 En la figura podemos encontrar el pinout de la placa que veremos: [ESP-WROOM-32](https://es.aliexpress.com/item/4000343057472.html?spm=a2g0s.9042311.0.0.87e463c0axFuLx)
 ![ESP-WROOM-32 pinout](https://components101.com/sites/default/files/component_pin/ESP32-Pinout.png)
 
-El ESP32 es una actualización del chip [ESP8266](https://www.espressif.com/en/products/hardware/esp8266ex/overview) que es el chip que usa, entre otras placas, la Wemos (ahora conocida como LOLIN) [D1 mini](../../../Wemos-D1-mini/wiki). El ESP32 introduce una serie de mejoras respecto al ESP8266. Ofrece tanto Bluetooth BLE (Bluetooth Low Energy), mientras que el 8266 sólo tiene WiFi (que también tiene el ESP32). Es más rápido y con doble núcleo. Es capaz de operar en modo potencia-ultra-baja, lo que le permite consumir muy poca batería.
+El ESP32 es una actualización del chip [ESP8266](https://www.espressif.com/en/products/hardware/esp8266ex/overview) que es el chip que usa, entre otras placas, la Wemos (ahora conocida como LOLIN) [D1 mini](../../../Wemos-D1-mini/wiki). El ESP32 introduce una serie de mejoras respecto al ESP8266. Ofrece tanto Bluetooth BLE (Bluetooth Low Energy) como WiFi (el 8266 sólo tiene WiFi). Es más rápido y de doble núcleo. Es capaz de operar en modo potencia-ultra-baja, lo que le permite consumir muy poca batería.
 
 Otras características del módulo ESP32:
 * Hasta 18 ADC (entradas analógicas) con 12-bit de resolución
@@ -31,3 +31,41 @@ Otras características del módulo ESP32:
 * Pre-amplificador analógico de potencia-ultra-baja
 
 Hay que tener en cuenta que algunos pines del ESP32 comparten las funcionalidades anteriormente mencionadas, así que no todas ellas están disponibles simultáneamente.
+
+# Módulos ESP32
+Hay una gran variedad de módulos basados en el chip ESP32, de la misma forma que hay varios módulos Arduino basados en chip AVR (Arduino UNO, nano, etc.).
+
+La mayoría de estas placas están basadas en el chip ESP32-WROOM.
+
+Las placas ESP32 DEV KIT y ESP32 NODEMCU son bastante populares y disponibles en Amazon y Aliexpress.
+
+Adafruit tiene la placa [HUZZAH32](https://www.adafruit.com/product/3405).
+
+Sparkfun tiene la placa [ESP32-Thing](https://www.adafruit.com/product/3405).
+
+Y luego está la placa [ESP32-Cam](https://es.aliexpress.com/item/33015018296.html?spm=a2g0o.cart.0.0.2ed13c00HDuzSO&mp=1) que integra una pequeña cámara de vídeo y microSD junto con el chip ESP32. Esta placa requiere un adaptador FTDI para poder programarla ya que no dispone de USB integrado.
+
+Es importante entender que aunque estas placas comparten características no todas tienen el mismo "pinout". En nuestros experimentos, me referiré a la función del pin (i.e. GPIO 4) en lugar del número de pin. Esto permitirá usar otras placas a las que uso yo.
+
+# Programando el ESP32
+El ESP32 se puede programar desde diferentes entornos de desarrollo. Se puede programar tanto en C++ (como en Arduino) o en MicroPython.
+
+Para obtener el máximo de características del ESP32 Espressif provee del [Espressif IoT Development Framework](https://docs.espressif.com/projects/esp-idf/en/stable/index.html), o ESP-IDF.
+
+Para principiantes, la mejor forma de comenzar es usando el [IDE de Arduino](https://www.arduino.cc/en/main/software). Aunque no es el mejor entorno para el ESP32, tiene la ventaja de ser una aplicación que conocemos muy bien y fácil de programar.
+
+Usaremos el entorno Arduino para nuestros experimentos.
+
+# Comenzando con el IDE Arduino
+Antes de poder usar el IDE de Arduino con una placa ESP32 necesitamos añadir las placas ESP32 al gestor de placas (Arduino IDE Board Manager).
+
+# Añadir ESP32 al Gestor de Placas de Arduino
+Para instalar las placas ESP32 sigue estos pasos:
+* Abre el IDE Arduino. Asegúrate de usar la versión 1.8 o superior.
+* Haz clic en el menú Archivo en la barra superior del menú.
+* Haz clic en Preferencias. Se abrirá el cuadro de diálogo Preferencias.
+* Deberías estar en la pestaña Ajustes del cuadro de diálogo Preferencias.
+* Busca el apartado “Gestor de URLs Adicionales de Tarjetas”.
+* If there is already text in this box add a coma at the end of it, then follow the next step.
+* Paste the following link into the text box – https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+* Haz Clic en el botón OK para guardar los cambios.
