@@ -9,7 +9,7 @@ Arduino ofrece un número considerable de E/S digital y analógico que satisface
 
 Es por esto que necesitamos considerar otras placas alternativas a Arduino.
 
-# Introducciendo ESP32
+# Introduciendo ESP32
 La gama [ESP32](https://www.espressif.com/en/products/hardware/esp32/overview) es en realidad una serie de microcontroladores producidos por Espressif Systems en Shangai. Hay disponibles varios módulos basados en ESP32 de coste muy bajo.
 
 En la figura podemos encontrar el pinout de la placa que veremos: [ESP-WROOM-32](https://es.aliexpress.com/item/4000343057472.html?spm=a2g0s.9042311.0.0.87e463c0axFuLx)
