@@ -1,1 +1,1 @@
-Welcome to the ESP32-intro wiki!
+Puedes navegar por los diferentes capítulos de la documentación mediante el menú de la derecha. Te sugiero que comiences por la sección [[Introducción|Introducción]]
