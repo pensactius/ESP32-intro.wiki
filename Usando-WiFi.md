@@ -1,4 +1,4 @@
-_extraído de [dronebotworkshop.com](https://dronebotworkshop.com/esp32-intro/)_
+_(Extraído de [dronebotworkshop.com](https://dronebotworkshop.com/esp32-intro/))_
 
 Ahora que ya sabemos lo básico para trabajar, vamos a realizar algunos experimentos más interesantes. Cuando instalas las placas ESP32 en el IDE de Arduino se instalan también una serie de ejemplos que ilustran cómo usar diferentes características de la ESP32.
 
@@ -91,4 +91,4 @@ El código utiliza la librería WiFi y es bastante fácil de entender. El comand
 
 Carga el código a la placa ESP32, recuerda pulsar BOOT si fuera necesario. Abre el monitor serie (asegurate de configurarlo a 115,200 baudios).
 
-![](../../blob/main/wiki/ESP32_wifi_scan.PNG)
+![](https://github.com/pensactius/ESP32-intro/blob/main/wiki/ESP32_wifi_scan.PNG)
