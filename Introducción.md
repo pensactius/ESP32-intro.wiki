@@ -66,8 +66,8 @@ Para instalar las placas ESP32 sigue estos pasos:
 * Haz clic en Preferencias. Se abrirá el cuadro de diálogo Preferencias.
 * Deberías estar en la pestaña Ajustes del cuadro de diálogo Preferencias.
 * Busca el apartado “Gestor de URLs Adicionales de Tarjetas”.
-* If there is already text in this box add a coma at the end of it, then follow the next step.
-* Paste the following link into the text box – https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+* Si ya hay texto en ese cuadro de texto añade una coma al final de este y continúa con el siguiente paso.
+* Pega el siguiente enlace en el cuadro de texto – https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 * Haz Clic en el botón OK para guardar los cambios.
 
 Debería quedar algo así:
