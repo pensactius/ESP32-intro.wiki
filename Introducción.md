@@ -81,3 +81,5 @@ A continuación deberás usar esta nueva entrada para descargar las placas ESP32
 * En el filtro de búsqueda teclea “esp32”.
 * Deberías encontrar “esp32 by Espressif Systems”. Selecciona esta entrada y haz clic en el botón Instalar.
 * Esto instalará las placas ESP32 en el IDE de Arduino.
+
+Ahora en el apartado de Placa: deberás ver las placas basadas en ESP32. Deberás seleccionar la correspondiente (o una equivalente). Nosotros trabajaremos con la placa ESP_WROOM-32D, así que seleccionaremos `"ESP32 DEV Module"`.
