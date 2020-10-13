@@ -93,7 +93,7 @@ La resistencia para proteger el LED será la típica de 220 o 330 ohms. El cuadr
 
 # Hola Mundo - Parpadeo ESP32
 Vamos a realizar el típico proyecto "Hola Mundo" para microcontroladores: un LED que parpadea. El clásico programa *Blink* para ESP32 sería el siguiente:
-```C++
+```c++
 int ledPin = 2;
 
 void setup() {
@@ -112,4 +112,19 @@ void loop() {
 
 }
 ```
+Hemos usado el GPIO 2 porque en algunas placas ESP32 está conectada a un LED interno (como sucede con en placas Arduino con el pin 13). Aunque no siempre es el caso, en nuestra placa, por ejemplo no hay LED interno y hemos tenido que conectar un LED externo al GPIO 2 mediante su correspondiente resistencia.
+Además hemos hecho uso del monitor serie para mostrar el estado del LED. Fíjate que hemos usado una velocidad de transferencia mayor. Es común en placas ESP32 usar velocidades serie de 115200 baudios.
+
+# Subir el programa
+Después de teclear el programa deberás compilarlo y subirlo a la placa ESP32. Con las placas basadas en Arduino es tan simple como pulsar el botón *Subir* y ambos se ejecutan automáticamente. Con placas basadas en ESP, no obstante, es posible que requieran de un paso adicional.
+
+Comienzas igual, dándole al botón de *Subir* y comienza la compilación. Observarás que tarda algo más en compilar programas para ESP32 que para Arduino. Observa el estado en la parte inferior del IDE de Arduino. Cuando finalice el proceso de compilación aparecerá el mensaje `"Conectando"`, seguido de unos puntos.
+
+Cuando veas esto, pulsa el botón BOOT (a veces pone *IO0*) y mantenlo apretado hasta que aparezca el progreso de subida.
+
+![BOOT, EN](https://i1.wp.com/dronebotworkshop.com/wp-content/uploads/2020/04/esp32-buttons.jpg?w=768&ssl=1)
+
+Cuando el programa termine de subirse a la placa puede que necesites pulsar el botón *ENABLE* o *RESET* (algunas placas no necesitan este paso).
+
+En el caso de la placa que estamos usando no ha sido necesario ninguno de los pasos anteriores. Al igual que con un Arduino normal, el programa se compila y sube automáticamente en cuanto pulsamos *Subir*, así que depende de la placa que sea necesario o no.
 
