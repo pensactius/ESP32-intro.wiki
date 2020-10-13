@@ -84,7 +84,7 @@ A continuación deberás usar esta nueva entrada para descargar las placas ESP32
 
 Ahora en el apartado de Placa: deberás ver las placas basadas en ESP32. Deberás seleccionar la correspondiente (o una equivalente). Nosotros trabajaremos con la placa ESP_WROOM-32D, así que seleccionaremos `"ESP32 DEV Module"`.
 
-# Conexiones Experimentos
+# Conexiones para los Experimentos
 Para los próximos experimentos usaremos el siguiente conexionado (extraído de la página *dronebotworkshop.com*). Como se mencionó antes, nos referimos a los pines por su nombre GPIO, no por por los números en la placa, pues puede variar en las diferentes placas ESP32.
 
 ![Conexiones experimentos](https://i0.wp.com/dronebotworkshop.com/wp-content/uploads/2020/04/esp32-hookup.jpeg?w=768&ssl=1)
