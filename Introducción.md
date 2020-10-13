@@ -26,7 +26,7 @@ Otras características del módulo ESP32:
 * Dos interfaces I2S (para audio digital)
 * Tres UARTs para comunicaciones serie
 * Hasta 8 canales IR de control remoto
-* Hasta 16 canales de LED PEM (pulse width modulation)
+* Hasta 16 canales de LED PWM (pulse width modulation)
 * Sensor integrado efecto HAL (sensor de campo magnético)
 * Pre-amplificador analógico de potencia-ultra-baja
 
