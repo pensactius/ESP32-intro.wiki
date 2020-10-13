@@ -92,3 +92,7 @@ El código utiliza la librería WiFi y es bastante fácil de entender. El comand
 Carga el código a la placa ESP32, recuerda pulsar BOOT si fuera necesario. Abre el monitor serie (asegurate de configurarlo a 115,200 baudios).
 
 ![](https://github.com/pensactius/ESP32-intro/blob/main/wiki/ESP32_wifi_scan.PNG)
+
+Al abrir el monitor serie por primera vez es posible que salga basura, esto es porque la señal serie no se ha sincronizado correctamente. Si pasa esto, simplemente pulsa el botón RESET (o EN) de la placa ESP32.
+
+Deberías ver el escaneo de las redes WiFi disponibles en tu localización.
