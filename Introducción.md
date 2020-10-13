@@ -83,3 +83,33 @@ A continuación deberás usar esta nueva entrada para descargar las placas ESP32
 * Esto instalará las placas ESP32 en el IDE de Arduino.
 
 Ahora en el apartado de Placa: deberás ver las placas basadas en ESP32. Deberás seleccionar la correspondiente (o una equivalente). Nosotros trabajaremos con la placa ESP_WROOM-32D, así que seleccionaremos `"ESP32 DEV Module"`.
+
+# Conexiones Experimentos
+Para los próximos experimentos usaremos el siguiente conexionado (extraído de la página *dronebotworkshop.com*). Como se mencionó antes, nos referimos a los pines por su nombre GPIO, no por por los números en la placa, pues puede variar en las diferentes placas ESP32.
+
+![Conexiones experimentos](https://i0.wp.com/dronebotworkshop.com/wp-content/uploads/2020/04/esp32-hookup.jpeg?w=768&ssl=1)
+
+La resistencia para proteger el LED será la típica de 220 o 330 ohms. El cuadradito de color naranja es un sensor de tacto. Cualquier objeto metálico conectado con un cable bastará. Aunque si quieres, por ahora, lo puedes ignorar. Por ahora, únicamente necesitaremos el LED, así que si quieres puedes ignorar las conexiones `GPIO 0` y `GPIO 4`.
+
+# Hola Mundo - Parpadeo ESP32
+Vamos a realizar el típico proyecto "Hola Mundo" para microcontroladores: un LED que parpadea. El clásico programa *Blink* para ESP32 sería el siguiente:
+```C++
+int ledPin = 2;
+
+void setup() {
+  pinMode(ledPin, OUTPUT);  
+  Serial.begin(115200);
+}
+
+void loop() {
+  Serial.println("ENCENDIDO");
+  digitalWrite(ledPin, HIGH);
+  delay(1000);
+
+  Serial.println("APAGADO");
+  digitalWrite(ledPin, LOW);
+  delay(500);
+
+}
+```
+
