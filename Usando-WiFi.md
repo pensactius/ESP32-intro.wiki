@@ -33,7 +33,9 @@ Esto permite al ESP32 crear su propia red IP, independiente de cualquier red WiF
 # Escaneo de redes WiFi
 El primer ejemplo que vamos a ver es el _WiFi Scanner_. Como su nombre indica, este programa escanea las redes WiFi locales. Después muestra los resultados por el monitor serie. Los resultados incluyen el SSID (nombre), intensidad de la señal en dBm y un indicador si la red está protegida.
 
-Puedes encontrar este ejemplo en `Archivo/Ejemplos/Ejemplos para ESP32 Dev Module\WiFi\WiFi Scan`
+Puedes encontrar este ejemplo en 
+
+`Archivo/Ejemplos/Ejemplos para ESP32 Dev Module\WiFi\WiFi Scan`
 ```C++
 /*
  *  This sketch demonstrates how to scan WiFi networks.
@@ -84,3 +86,9 @@ void loop()
     delay(5000);
 }
 ```
+
+El código utiliza la librería WiFi y es bastante fácil de entender. El comando `WiFi.scanNetworks` escanea las redes disponibles y las guarda en un array. Este array es recorrido para producir los resultados.
+
+Carga el código a la placa ESP32, recuerda pulsar BOOT si fuera necesario. Abre el monitor serie (asegurate de configurarlo a 115,200 baudios).
+
+![](../../blob/main/wiki/ESP32_wifi_scan.PNG)
