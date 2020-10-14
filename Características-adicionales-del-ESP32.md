@@ -65,3 +65,18 @@ const char* ssid       = "YOUR_SSID";
 const char* password   = "YOUR_PASS";
 ```
 Deberás cambiar `YOUR_SSID` por el nombre de tu red WiFi y `YOUR_PASS` por el password de tu WiFi.
+
+# Cómo calcular la diferencia GMT y el Horario de Verano
+Lo hora correcta obtenida de Internet depende de tu Zona Horaria, y deberás proveer esta información en el código del programa. En concreto:
+* GMT Offset - Es el número de segundos que tu zona horaria difiere de GMT. Puede ser positivo o negativo.
+* Daylight Offset - Si tu zona horaria cambia la hora en verano, este se refiere al número de segundos que avanzas el reloj en Horario de Verano.
+
+Para calcular el offset GMT debes saber cuántas horas de diferencia hay en tu Zona Horaria respecto a la Zona Greenwich Mean Time. Si no conoces este dato, puedes usar una de las múltiples [calculadoras en Internet](https://greenwichmeantime.com/time/to/gmt-local/) Este valor puede ser positivo (si estás al Este de Greenwich) o negativo (si estás al Oeste, i.e. América del Norte y del Sur).
+
+A continuación deberás convertir este desplazamiento en segundos, es decir, deberás multiplicar el valor por 3600, ya que hay 3600 segundos en una hora.
+
+Por ejemplo, la zona horaria de España es GMT+1 (excepto las Islas Canarias). Por tanto el offset GMT es +1 x 3600 = 3600. Por tanto el GMT Offset es 3600.
+
+Además en España en Abril cambiamos la hora y la adelantamos +1 hora, por tanto el Daylight Offset será de +1 x 3600 = 3600.
+
+![Hora en tiempo real desde ESP32](https://github.com/pensactius/ESP32-intro/blob/main/wiki/ESP32_NTP_Time.PNG)
