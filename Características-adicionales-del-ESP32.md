@@ -79,4 +79,6 @@ Por ejemplo, la zona horaria de España es GMT+1 (excepto las Islas Canarias). P
 
 Además en España en Abril cambiamos la hora y la adelantamos +1 hora, por tanto el Daylight Offset será de +1 x 3600 = 3600.
 
+Después de modificar el código acordemente con los parámetros WiFi y desplazamientos de Zona Horaria el resultado mostrado por el monitor serie es similar al siguiente:
+
 ![Hora en tiempo real desde ESP32](https://github.com/pensactius/ESP32-intro/blob/main/wiki/ESP32_NTP_Time.PNG)
