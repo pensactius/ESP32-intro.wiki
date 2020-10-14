@@ -56,3 +56,11 @@ void loop()
   delay(1000);
   printLocalTime();
 }```
+
+El programa necesita conectarse a Internet, así que deberás editar el código e introducir los datos de tu conexión WiFi. Es decir en estas líneas:
+
+```C++
+const char* ssid       = "YOUR_SSID";
+const char* password   = "YOUR_PASS";
+```
+Deberás cambiar `YOUR_SSID` por el nombre de tu red WiFi y `YOUR_PASS` por el password de tu WiFi.
