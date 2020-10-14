@@ -55,7 +55,8 @@ void loop()
 {
   delay(1000);
   printLocalTime();
-}```
+}
+```
 
 El programa necesita conectarse a Internet, así que deberás editar el código e introducir los datos de tu conexión WiFi. Es decir en estas líneas:
 
