@@ -203,6 +203,8 @@ Por defecto la IP asignada al servidor web será `192.168.4.1`. Es importante co
 
 Después de cargar el programa al ESP32 pulsa el botón de reset. Podrás ver cierta información de las peticiones a la web generada mediante el monitor serie.
 
+![Monitorizando el estado del AP creado](https://github.com/pensactius/ESP32-intro/blob/main/wiki/ESP32_AP_monitor.PNG)
+
 Ahora utiliza un dispositivo como un ordenador, tableta o movil y escanea las redes Wifi disponibles. Deberías encontrar una llamada _"yourAP"_. Conecta a esa red, usando la contraseña _"yourPassword"_.
 
 ![Conectando al punto de acceso](https://github.com/pensactius/ESP32-intro/blob/main/wiki/ESP32_APConnect.jpg)
